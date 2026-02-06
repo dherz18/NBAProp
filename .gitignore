@@ -1,0 +1,23 @@
+# Data
+data/
+*.csv
+*.xlsx
+
+# Cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.egg-info/
+
+# Environment
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Results
+results/*.png
+results/*.pkl
