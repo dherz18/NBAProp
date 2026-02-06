@@ -1,6 +1,6 @@
 # NBA Player Points Prediction
 
-A data science project demonstrating end-to-end machine learning workflow for predicting NBA player scoring using real game data.
+A data science project demonstrating end-to-end machine learning workflow for predicting NBA player points in a single game using real game data.
 
 ## Overview
 
@@ -8,16 +8,19 @@ This project showcases:
 
 - **Data Collection**: NBA game logs via `nba_api`
 - **Feature Engineering**: Lagged stats, opponent defense ratings, game context
+  - Uses only pre-game available features
+  - Uses rolling stats shifted by 1 game (no leakage)
 - **Time-based Validation**: Proper train/test split to avoid data leakage
-- **Model Comparison**: 11 different regressors (Random Forest, XGBoost, Neural Networks, etc.)
+- **Model Comparison**: Multiple regressors with systematic evaluation
 - **Error Analysis**: Residual examination, feature importance, worst predictions
 
 ## Results
 
-All models achieved high MAE (~5-7 points), reflecting the inherent difficulty of predicting player performance with limited features. This is a **realistic outcome** showing the importance of:
+Models achieved MAE around ~5–7 points. This reflects the inherent difficulty of predicting NBA scoring from a small sample and limited features. This is a realistic outcome showing the importance of:
 
 - Domain knowledge (injury status, rest, matchups matter)
 - Feature richness
+- Sample size
 - Managing expectations in real-world modeling
 
 ## Key Learnings
@@ -45,10 +48,9 @@ SEASON = "2025-26"
 
 ```
 ├── notebooks/         # Jupyter notebooks for analysis
-├── src/               # Reusable Python modules
-├── data/              # Data storage (not tracked in git)
-├── results/           # Output plots & results
-└── requirements.txt   # Python dependencies
+├── README.md          # This file
+├── requirements.txt   # Python dependencies
+└── .gitignore         # Git ignore rules
 ```
 
 ## Next Steps
@@ -57,14 +59,5 @@ To improve predictions:
 
 1. Add injury data (nba_api or ESPN)
 2. Include betting lines (Vegas insights)
-3. Add rest days, back-to-backs, travel
-4. Try advanced techniques: ensembling, neural networks with time series
-5. Predict multiple outcomes (assists, rebounds, etc.)
-
-## Author
-
-[Your Name] | Data Science | [Your GitHub/Portfolio]
-
----
-
-**Note**: This project demonstrates real-world modeling challenges. Perfect accuracy isn't always possible, and understanding _why_ predictions fail is often more valuable than high scores with limited data.
+3. Add travel
+4. Predict multiple outcomes (assists, rebounds, etc.)
