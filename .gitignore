@@ -1,15 +1,14 @@
-# Data
+# Data (local only)
 data/
-*.csv
-*.xlsx
 
-# Cache
+# Python cache
 __pycache__/
 *.pyc
-.ipynb_checkpoints/
-*.egg-info/
 
-# Environment
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
 venv/
 env/
 .env
@@ -17,7 +16,3 @@ env/
 # IDE
 .vscode/
 .idea/
-
-# Results
-results/*.png
-results/*.pkl
