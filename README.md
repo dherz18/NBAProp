@@ -16,7 +16,7 @@ This project showcases:
 
 ## Results
 
-Models achieved MAE around ~5–7 points. This reflects the inherent difficulty of predicting NBA scoring from a small sample and limited features. This is a realistic outcome showing the importance of:
+Models achieved MAE around ~3–6 points. This reflects the inherent difficulty of predicting NBA scoring from a small sample and limited features. This is a realistic outcome showing the importance of:
 
 - Domain knowledge (injury status, rest, matchups matter)
 - Feature richness
@@ -47,7 +47,7 @@ SEASON = "2025-26"
 ## Project Structure
 
 ```
-├── notebooks/         # Jupyter notebooks for analysis
+├── notebooks/         # Jupyter notebook for analysis
 ├── README.md          # This file
 ├── requirements.txt   # Python dependencies
 └── .gitignore         # Git ignore rules
@@ -60,4 +60,4 @@ To improve predictions:
 1. Add injury data (nba_api or ESPN)
 2. Include betting lines (Vegas insights)
 3. Add travel
-4. Predict multiple outcomes (assists, rebounds, etc.)
+4. Include more advanced stats (USG%, TS%, eFG% exc.)
